@@ -175,6 +175,19 @@ const components = [
     ],
   },
   {
+    title: "نوافذ السوق (ريلز)",
+    icon: "sicon-image",
+    name: "souk-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["من المطحنة", "From the mill"], title: ["شاهد البهار من الحبة إلى القدر", "Watch the spice from seed to pot"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/4902158/4902158-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/4902158/pexels-photo-4902158.jpeg?auto=compress&cs=tinysrgb&w=600", ["الطحن", "Grinding"], ["في الهاون", "In the mortar"], ["درجة الطحن", "Grind sizes"], "#grind"],
+        ["https://videos.pexels.com/video-files/5491469/5491469-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5491469/pexels-photo-5491469.jpeg?auto=compress&cs=tinysrgb&w=600", ["الخلطة", "The blend"], ["كبسة البيت", "House kabsa"], ["اصنع خلطتك", "Make a blend"], "#blend"],
+        ["https://videos.pexels.com/video-files/8107809/8107809-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/8107809/pexels-photo-8107809.jpeg?auto=compress&cs=tinysrgb&w=600", ["على النار", "On the stove"], ["بهار المندي", "Mandi mix"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/8296067/8296067-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/8296067/pexels-photo-8296067.jpeg?auto=compress&cs=tinysrgb&w=600", ["التذوق", "Tasting"], ["صلصة حارة", "Hot sauce"], ["بهارات الطبخات", "Dish sets"], "#dishes"],
+      ] }),
+  },
+  {
     title: "أسئلة العطّار",
     icon: "sicon-help",
     name: "spice-faq",
@@ -242,6 +255,13 @@ const components = [
     }),
   },
   {
+    title: "فاتورة الخصم (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "souk-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["فاتورة رقم ٢٦", "Receipt no. 26"], title: ["خصم على أول خلطة", "Off your first blend"], text: ["أضف الكود في الفاتورة ونطحن خلطتك مجاناً.", "Add the code on the receipt and the grinding is free."], percent: ["١٥٪", "15%"], code: "ATTAR15", note: ["على الطلبات فوق ٨٠ ر.س.", "On orders over SAR 80."], button: ["اصنع خلطتك", "Make your blend"], image: IMG.mortar }),
+  },
+  {
     title: "فوتر العطّار",
     icon: "sicon-store",
     name: "souk-footer",
@@ -258,26 +278,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن البهارات", "Hello, I have a question about spices"],
       waBg: "#7a8a2a", waInk: "#ffffff", topBg: "#c0392b", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "نوافذ السوق (ريلز)",
-    icon: "sicon-image",
-    name: "souk-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["من المطحنة", "From the mill"], title: ["شاهد البهار من الحبة إلى القدر", "Watch the spice from seed to pot"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/4902158/4902158-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/4902158/pexels-photo-4902158.jpeg?auto=compress&cs=tinysrgb&w=600", ["الطحن", "Grinding"], ["في الهاون", "In the mortar"], ["درجة الطحن", "Grind sizes"], "#grind"],
-        ["https://videos.pexels.com/video-files/5491469/5491469-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5491469/pexels-photo-5491469.jpeg?auto=compress&cs=tinysrgb&w=600", ["الخلطة", "The blend"], ["كبسة البيت", "House kabsa"], ["اصنع خلطتك", "Make a blend"], "#blend"],
-        ["https://videos.pexels.com/video-files/8107809/8107809-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/8107809/pexels-photo-8107809.jpeg?auto=compress&cs=tinysrgb&w=600", ["على النار", "On the stove"], ["بهار المندي", "Mandi mix"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/8296067/8296067-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/8296067/pexels-photo-8296067.jpeg?auto=compress&cs=tinysrgb&w=600", ["التذوق", "Tasting"], ["صلصة حارة", "Hot sauce"], ["بهارات الطبخات", "Dish sets"], "#dishes"],
-      ] }),
-  },
-  {
-    title: "فاتورة الخصم (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "souk-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["فاتورة رقم ٢٦", "Receipt no. 26"], title: ["خصم على أول خلطة", "Off your first blend"], text: ["أضف الكود في الفاتورة ونطحن خلطتك مجاناً.", "Add the code on the receipt and the grinding is free."], percent: ["١٥٪", "15%"], code: "ATTAR15", note: ["على الطلبات فوق ٨٠ ر.س.", "On orders over SAR 80."], button: ["اصنع خلطتك", "Make your blend"], image: IMG.mortar }),
   },
 ];
 
