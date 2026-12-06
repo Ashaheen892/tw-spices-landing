@@ -289,7 +289,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-spices-landing",
-  name: { ar: "مجموعة البهارات والعطارة", en: "Spices" },
+  name: { ar: "مجموعة البهارات والعطارة", en: "Saji Spices" },
   description: {
     ar: "صفحتا هبوط لمتاجر البهارات والعطارة. عطّار تعرض البهارات وصانع الخلطة وبهارات كل طبخة ودرجة الطحن ومدة النكهة والشراء بالوزن، وبهار تختصر الطريق إلى الطبخات والوزن والآراء.",
     en: "Two landing pages for spice stores. Attar shows the spices, a blend maker, dish sets, grind sizes, shelf life and buying by weight. Bahar goes straight to dishes, weights and reviews.",
