@@ -3293,20 +3293,20 @@
         {
             "id": "6ce4f978-2d47-4ef3-b5bb-eaaae3cf4c7e",
             "path": "templates.attar",
-            "category_id": "",
+            "category_id": 1337421468,
             "primary_color": "#c0392b",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/yxxp8rnxjiha/attar"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/yxxp8rnxjiha/attar",
+            "is_default": true
         },
         {
             "id": "acedbae2-6235-4489-a286-fc9c1944a47b",
             "path": "templates.bahar",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#e1a12b",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/yxxp8rnxjiha/bahar"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/yxxp8rnxjiha/bahar",
+            "is_default": false
         }
     ]
 }
